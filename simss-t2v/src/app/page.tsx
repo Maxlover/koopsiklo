@@ -219,7 +219,7 @@ export default function HomeLandingPage() {
           <div className="flex items-center gap-4">
             {!headerLogoError ? (
               <img 
-                src="/koopsiklo.jpeg" 
+                src="/koopsiklo.jpg" 
                 alt="Koop-Siklo Logo" 
                 onError={() => setHeaderLogoError(true)}
                 className="h-12 w-auto object-contain rounded-xl shadow-lg border border-slate-700/50 bg-[#0d1527] p-1"
@@ -375,7 +375,7 @@ export default function HomeLandingPage() {
             <div className="p-4 bg-[#121c38]/90 border-2 border-[#00e699]/40 rounded-3xl shadow-2xl shadow-[#00e699]/10 inline-block backdrop-blur-md">
               {!heroLogoError ? (
                 <img 
-                  src="/koopsiklo.jpeg" 
+                  src="/koopsiklo.jpg" 
                   alt="Koop-Siklo Hero Logo" 
                   onError={() => setHeroLogoError(true)}
                   className="h-28 sm:h-36 w-auto object-contain rounded-2xl"
@@ -789,7 +789,7 @@ export default function HomeLandingPage() {
           {/* Partner Info */}
           <div className="flex items-center gap-3 bg-[#0b1329] px-4 py-2.5 rounded-2xl border border-slate-800">
             <img 
-              src="/simss.jpeg" 
+              src="/simss.jpg" 
               alt="SIMSS Logo" 
               className="h-8 w-auto object-contain rounded-lg bg-white p-0.5"
             />
